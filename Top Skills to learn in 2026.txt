@@ -1,0 +1,160 @@
+15 AI Skills to Master in 2026:
+
+------------------------------------------------Prompt Engineering----------------------------------------------
+*Structured Prompts
+*Context Rich Prompts
+*Chain of Thought
+*Prompt Evaluation
+
+
+      --Tools--
+          **ChatGPT
+          **Claude
+          **Gemini
+          **PromptPerfect
+
+-----------------------------------AI Workflow Automation------------------------------------------------
+
+*Trigger Based Automation
+*Action Orchestration
+*No Code Automation
+
+
+      --Tools--
+              **Zapier
+              **Make
+              **n8n
+              **Bardeen
+
+-------------------------------------------------------AI Agents and Agent Frameworks -----------------------------------
+          Autonomous Agents
+          Goal Driven Behavior
+          Decision Making
+      ***Tools
+            LangChain
+            CrewAI
+            AutoGen
+            MetaGPT
+
+---------------------------------------Retrieval Augmented Generation (RAG)-------------------------------------------
+*External Knowledge Integration
+*Private Data Retrieval
+*Real Time Data Access
+
+      --Tools--
+        **LlamaIndex
+        **LangChain
+        **Pinecone
+        **Weaviate
+        **FAISS
+
+------------------Multimodal AI Development---------------------
+*Text Understanding
+*Image Understanding
+*Audio Understanding
+*Video Understanding
+
+      --Tools--
+        **GPT 4
+        **Claude 3
+        **Gemini
+        **Stable Diffusion
+
+-------------------Fine Tuning and Custom AI Assistants----------------------------
+*Domain Adaptation
+*Instruction Tuning
+*Lightweight Fine Tuning
+
+
+      --Tools--
+
+        **Hugging Face
+        **LoRA
+        **PEFT
+        **OpenAI Fine Tuning
+
+    LLM Evaluation and Management
+      Output Quality Evaluation
+      Hallucination Detection
+      Performance Monitoring
+      Tools
+        TruLens
+        Ragas
+        Helicone
+        PromptLayer
+
+    AI Tool Stacking and Integration
+      Multi Tool Workflows
+      API Composition
+      Tool Selection Logic
+      Tools
+        LangChain Tools
+        OpenAI Functions
+        SerpAPI
+        Notion AI
+
+    SaaS AI App Development
+      AI Powered Products
+      Scalable Architectures
+      User Experience Integration
+      Tools
+        Bubble
+        Supabase
+        Replit
+        Cursor
+
+    Model Context Management
+      Context Window Management
+      Token Budgeting
+      Memory Handling
+      Tools
+        LangGraph
+        ReAct
+        LangChain Memory
+
+    Autonomous AI Planning and Reasoning
+      Task Decomposition
+      Plan And Execute
+      Reflection Loops
+      Tools
+        ReAct
+        Tree of Thought
+        AutoGPT
+        LangGraph
+
+    API Integration with LLMs
+      External Data Access
+      Tool Based APIs
+      Real World Actions
+      Tools
+        OpenAI Functions
+        LangChain Tools
+        REST APIs
+
+    Custom Embeddings and Vector Search
+      Embedding Generation
+      Semantic Search
+      Similarity Matching
+      Tools
+        OpenAI Embeddings
+        Cohere
+        FAISS
+        Weaviate
+
+    AI Governance and Safety
+      Bias Detection
+      Hallucination Control
+      Safety Constraints
+      Tools
+        Guardrails AI
+        Rebuff
+        NeMo Guardrails
+
+    Staying Ahead with AI Trends
+      Research Awareness
+      Infrastructure Evolution
+      Continuous Learning
+      Tools
+        Hugging Face Spaces
+        OpenAI Dev Blog
+        Arxiv
